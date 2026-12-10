@@ -2,7 +2,7 @@
 
 An intelligent, minimalist beauty chatbot built with React and powered by Groq's AI. SkinSense AI provides personalized skincare routines, home remedies, and self-care guidance with a beautiful pastel-themed UI.
 
-## ✨ Features
+## Features
 
 ### Core Features
 - **AI-Powered Skincare Guidance**: Personalized skincare routines for all skin types (oily, dry, sensitive, combination)
