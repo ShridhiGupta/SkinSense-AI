@@ -46,7 +46,7 @@ SkinSense AI provides step-by-step routines:
 - Skin type specific suggestions
 - Links and price ranges included
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 - Node.js (v14 or higher)
