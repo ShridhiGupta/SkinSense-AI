@@ -112,7 +112,7 @@ SkinSense AI/
 └── README.md                      # This file
 ```
 
-## 🔧 API Endpoints
+## API Endpoints
 
 ### `/api/chat` (POST)
 Sends a message to the beauty chatbot.
