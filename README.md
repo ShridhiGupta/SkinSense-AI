@@ -25,7 +25,7 @@ An intelligent, minimalist beauty chatbot built with React and powered by Groq's
 - **New Chat Button**: Create fresh conversations instantly
 - **Sticky Header**: Quick access to all features
 
-## 🌸 Skincare & Beauty Content
+## Skincare & Beauty Content
 
 ### Skincare Routines
 SkinSense AI provides step-by-step routines:
