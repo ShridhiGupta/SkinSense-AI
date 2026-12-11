@@ -161,7 +161,7 @@ Creates a fresh chat session.
 - **Hover Effects**: Interactive buttons with transforms
 - **Slide-up Entrance**: Components animate in when loaded
 
-## 💬 Usage Examples
+## Usage Examples
 
 ### Example 1: Skincare Routine
 **User**: "Create a morning routine for dry skin"
