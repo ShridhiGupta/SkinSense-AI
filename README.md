@@ -141,7 +141,7 @@ Creates a fresh chat session.
 }
 ```
 
-## 🎨 Design Features
+## Design Features
 
 ### Color Scheme (Pastel Theme)
 - **Primary Colors**: Blush Pink (#FADADD), Peach (#FFE5B4)
