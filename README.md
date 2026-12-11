@@ -175,7 +175,7 @@ Creates a fresh chat session.
 **User**: "How to improve my skin health?"
 **SkinSense AI**: Includes skincare, hydration, sleep, meditation, and diet tips
 
-## ⚠️ Important Disclaimers
+## Important Disclaimers
 
 - **Not Medical Advice**: SkinSense AI provides beauty and wellness guidance, not medical diagnosis
 - **Patch Testing**: Always test new ingredients on a small patch of skin first
