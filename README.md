@@ -165,7 +165,7 @@ Creates a fresh chat session.
 
 ### Example 1: Skincare Routine
 **User**: "Create a morning routine for dry skin"
-**SkinSense AI**: Provides step-by-step routine with emojis and natural ingredient suggestions
+**SkinSense AI**: Provides step-by-step routine with emojis and natural ingredient suggestions.
 
 ### Example 2: Home Remedy
 **User**: "Home remedy for acne?"
