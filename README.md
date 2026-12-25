@@ -63,7 +63,7 @@ cd SkinSense-AI
 
 2. **Install dependencies**
 ```bash
-npm install
+npm install 
 ```
 
 3. **Set up Groq API Key**
