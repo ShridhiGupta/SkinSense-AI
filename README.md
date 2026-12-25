@@ -53,7 +53,7 @@ SkinSense AI provides step-by-step routines:
 - npm or yarn
 - Groq API Key (get free API key at https://groq.com)
 
-### Installation
+### Installation 
 
 1. **Clone the repository**
 ```bash
